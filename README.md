@@ -1,16 +1,21 @@
-# React + Vite
+Tecnologías utilizadas
+Para el desarrollo de esta aplicación se emplearon las siguientes herramientas:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React: Librería principal utilizada para la construcción de la interfaz de usuario y la gestión del estado de la orden.
 
-Currently, two official plugins are available:
+Vite: Herramienta de construcción que permite un entorno de desarrollo rápido y optimizado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+JavaScript (ES6+): Lenguaje de programación empleado para la lógica de negocio, incluyendo cálculos financieros y manipulación de arreglos.
 
-## React Compiler
+CSS Puro: Se utilizó CSS estándar para el diseño y maquetación, garantizando un control total sobre la apariencia visual sin dependencias externas.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hooks (useState): Funcionalidad de React utilizada para mantener sincronizada la interfaz con los datos de la orden y la propina en tiempo real.
 
-## Expanding the ESLint configuration
+Funciones principales
+Menú Interactivo: Selección de productos que se añaden directamente a la sección de consumo.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Gestión de Cantidades: Sistema inteligente que incrementa la cantidad de un producto si este ya ha sido seleccionado previamente.
+
+Cálculo de Totales: Desglose automático de subtotal, monto de propina (basado en porcentajes de 10%, 20% o 50%) y el total final a pagar.
+
+Finalización de Orden: Funcionalidad para guardar la orden actual y restablecer los valores para un nuevo registro.
