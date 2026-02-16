@@ -1,0 +1,69 @@
+:root {
+  --primary-color: #22d3ee; /* El verde menta del encabezado */
+  --border-color: #e2e8f0;
+}
+
+.header {
+  background-color: var(--primary-color);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 0 1rem;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--primary-color);
+  background: white;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu-item:hover {
+  background-color: #ccfbf1;
+}
+
+.order-container {
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.btn-remove {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.btn-save {
+  background-color: black;
+  color: white;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
